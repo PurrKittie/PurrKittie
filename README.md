@@ -1,16 +1,62 @@
-## Hi there 👋
 
-<!--
-**PurrKittie/PurrKittie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm PurrKittie 👋
 
-Here are some ideas to get you started:
+```txt
+SOC | Python | Bash | Security Operations | Detection | Labs
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+Coming soon.
+
+Focused on cybersecurity, SOC processes, security monitoring, and practical security engineering. Building experience through laboratory environments, simulations, and hands-on projects.
+
+## Goal
+
+**Senior SOC Security Architect**
+
+## Languages
+
+* Python
+* Bash
+
+## Tech Stack
+
+* Linux
+* Networking
+* SIEM
+* Security Monitoring
+* Log Analysis
+* Incident Response
+* Docker
+* Git
+* APIs
+* Databases
+* Virtualization
+* Threat Detection
+* Automation
+* Web Technologies
+* SOC Tooling
+
+## Projects
+
+### Laboratory & Simulation Environment
+
+* SOC workflow simulations
+* Detection and monitoring practice
+* Security laboratory environments
+* Incident response simulations
+* Threat analysis exercises
+* Network monitoring laboratories
+
+## GitHub
+
+Repositories focused on:
+
+* Security labs
+* SOC experiments
+* Automation scripts
+* Learning projects
+* Detection engineering practice
+
+> Learn. Build. Analyze. Improve.
